@@ -6,7 +6,7 @@ The mission of The Invisible Internet Project Foundation is to build technology 
 ### Our Values
 
 The Invisible Internet Project Foundation is a collaborative effort to prioritize privacy and security by design communication, and censorship resistant technologies and a free to use network (I2P). 
-In order to to continue to strengthen the network against attacks, make the software more usable, and inform the future of its tooling and development, the project encourages respectful communication and does not tolerate alienating or abusive behaviour on its project forums.
+In order to to continue to strengthen the network against attacks, make the software more usable, and inform the future of its tooling and development, the project encourages respectful communication and does not tolerate alienating or abusive behaviour on its project forums. The I2P Usability Lab is an inclusive place for any person who cares about privacy and its sustainability in FOSS. 
 
 ### Our Standards
 
@@ -49,6 +49,8 @@ People are complicated. You should expect to be misunderstood and to misundersta
 Give people the benefit of the doubt. Even if the intent was to provoke, do not rise to it. It is the responsibility of all parties to de-escalate conflict when it arises.
 
 Healthy debate and disagreement are essential to a healthy project and community. However, it is never ok to be disrespectful. We value diverse opinions, but we value respectful behaviour more.
+
+We do not tolerate harassment or hatred towards any group of people. This is a project that provides resources for human rights. That includes all humans. 
 
 
 ### Scope
