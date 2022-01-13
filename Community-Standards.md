@@ -53,10 +53,10 @@ Healthy debate and disagreement are essential to a healthy project and community
 
 ### Scope
 
-These standards and values apply to designated Foundation designated spaces ( Discord, Whereby, Mattermost, Gitlab ) and when the Foundation Stewards have a reasonable belief that an individual’s behaviour may have a negative impact on the project or its community. They also apply when an individual is officially representing the Foundation in public spaces. Examples of representing the  Foundation include using an official email address, posting via an official social media account, or acting as an appointed representative at an online or offline event.
+These standards and values apply to designated Foundation designated spaces ( Discord, Whereby, Github ) and when the Foundation Stewards have a reasonable belief that an individual’s behaviour may have a negative impact on the project or its community. They also apply when an individual is officially representing the Foundation in public spaces. Examples of representing the  Foundation include using an official email address, posting via an official social media account, or acting as an appointed representative at an online or offline event.
 
 ### Enforcement Responsibilities
-Community leaders are responsible for clarifying and enforcing our standards of acceptable behaviour and will take appropriate and fair corrective action in response to any behaviour that they deem inappropriate, threatening, offensive, or harmful.
+Community leaders are responsible for clarifying and enforcing our standards of acceptable behaviour and will take appropriate and fair corrective action in response to any behaviour that they deem inappropriate, threatening, offensive, or harmful. Sadie is the primary contact for the Usability Lab, and the Discord server. 
 
 Attribution
 https://www.contributor-covenant.org/
